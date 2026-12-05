@@ -1,0 +1,22 @@
+SISTEMA DE CAÇA AOS NPC'S
+
+ESCOLHENDO SEUS ADVERSÁRIOS
+
+Para começar a caçar um npc, primeiro você deve sair de sua vila e adentrar a um dos caminhos do RPG, qualquer um a partir da entrada da vila. 
+
+Após isso, você ler o catálogo de npcs do RPG e escolhe a quantidade de cada npc que você gostaria de enfrentar. informe isso à um mestre de cenas, junto do caminho em que você se encontra. 
+
+Batalha
+
+O mestre de cenas envia os card dos npcs e seus derviados, logo em seguida, ele marca você para iniciar o combate. Você deve se apresentar em até 10 minutos usando o comando abaixo:
+
+*/Me defendido*
+*atk: seu ataque*
+
+[chat, deixe isso em um bloco de codigo na hora de escrever o sistema]
+
+Após isso, a batalha segue normalmente, como qualquer outra batalha do RPG.  
+
+ENCERRAMENTO
+
+Após derrotar todos os npcs, o mestre de cenas irá sortear os seus prêmios usando uma ferramenta própria do RPG. 

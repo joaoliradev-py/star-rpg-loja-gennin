@@ -189,6 +189,15 @@
                                 </li>
                                 <li>
                                     <details>
+                                        <summary class="font-bold text-rose-500">Caça de NPCs</summary>
+                                        <ul class="p-2 rounded-lg mt-1">
+                                            <li><a href="pages/sistemas/caca_npcs/sistema.html">Sistema</a></li>
+                                            <li><a href="pages/sistemas/caca_npcs/catalogo.html">Catálogo</a></li>
+                                        </ul>
+                                    </details>
+                                </li>
+                                <li>
+                                    <details>
                                         <summary class="font-bold text-blue-500">Sistemas Exclusivos</summary>
                                         <ul class="p-2 rounded-lg mt-1">
                                             <li><a href="pages/sistemas/sistemas_exclusivos/absorcao_de_momoshiki.html">Absorção de Momoshiki</a></li>
@@ -377,6 +386,15 @@
                                         <li><a href="pages/sistemas/gedo_mazo.html">Gedō Mazō</a></li>
                                         <li><a href="pages/sistemas/comabte_logica.html">Combate de Lógica</a></li>
                                         <li><a href="pages/sistemas/jutsus_supremos.html">Jutsus Supremos</a></li>
+                                    </ul>
+                                </details>
+                            </li>
+                            <li>
+                                <details>
+                                    <summary class="font-bold text-rose-500">Caça de NPCs</summary>
+                                    <ul class="p-2 rounded-lg mt-1">
+                                        <li><a href="pages/sistemas/caca_npcs/sistema.html">Sistema</a></li>
+                                        <li><a href="pages/sistemas/caca_npcs/catalogo.html">Catálogo</a></li>
                                     </ul>
                                 </details>
                             </li>

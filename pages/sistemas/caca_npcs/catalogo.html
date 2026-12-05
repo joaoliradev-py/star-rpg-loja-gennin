@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de NPCs - Naruto RPG STAR</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <script>
+        const isGH = window.location.hostname.includes('github.io');
+        document.write(`<base href="${isGH ? '/star-rpg-loja-gennin/' : '/'}">`);
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="assets/style.css">
+    <style>
+        .pergaminho-card {
+            background: radial-gradient(circle at 20% 15%, rgba(255, 250, 235, 0.75) 0%, transparent 55%),
+                        radial-gradient(circle at 85% 85%, rgba(168, 120, 62, 0.25) 0%, transparent 55%),
+                        linear-gradient(165deg, #f5e6c4 0%, #ecd4a2 52%, #dfc084 100%);
+            color: #3d2814;
+            border: none;
+            filter: drop-shadow(0 6px 12px rgba(25, 14, 5, 0.45));
+            clip-path: polygon(
+                0% 1.5%, 4% 0.2%, 9% 1.2%, 15% 0%, 22% 1.1%, 29% 0.2%, 37% 1.3%, 44% 0.1%, 52% 1%, 60% 0%, 68% 1.2%, 76% 0.2%, 84% 1.1%, 92% 0%, 97% 1%, 100% 0.3%,
+                99.2% 8%, 100% 16%, 99% 25%, 100% 34%, 99.1% 44%, 100% 54%, 99% 65%, 100% 76%, 99.2% 87%, 100% 98.5%,
+                96% 99.8%, 90% 98.7%, 83% 100%, 75% 98.9%, 67% 99.8%, 59% 98.6%, 51% 100%, 43% 98.8%, 35% 99.9%, 27% 98.7%, 19% 99.8%, 11% 98.9%, 4% 100%, 0% 98.8%,
+                0.8% 90%, 0% 80%, 1% 70%, 0% 60%, 0.9% 50%, 0% 40%, 1% 30%, 0% 20%, 0.8% 10%
+            );
+            transition: transform 0.2s ease, filter 0.2s ease;
+        }
+        .pergaminho-card:hover {
+            transform: translateY(-4px) rotate(-0.4deg);
+            filter: drop-shadow(0 10px 18px rgba(25, 14, 5, 0.55));
+        }
+        .pergaminho-card .char-img-container {
+            border-bottom: 2px dashed rgba(120, 78, 36, 0.45);
+            background: rgba(92, 58, 26, 0.08);
+        }
+        .pergaminho-card .char-name {
+            color: #3a220d;
+            font-family: Georgia, 'Times New Roman', serif;
+            letter-spacing: 0.02em;
+        }
+        .pergaminho-drops {
+            background: rgba(120, 78, 36, 0.12);
+            border: 1px solid rgba(120, 78, 36, 0.28);
+            color: #3d2814;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- NavBar (Injetada automaticamente) -->
+    <script src="assets/navbar.js"></script>
+    <!-- fim NavBar -->
+
+    <main class="min-h-screen bg-[url(assets/images/floresta_nara.webp)] bg-cover bg-no-repeat bg-fixed bg-center p-4 md:p-8">
+        <div class="max-w-7xl mx-auto mt-24">
+            <div class="text-center mb-10 text-white">
+                <h1 class="text-4xl font-black uppercase tracking-tighter"
+                    style="text-shadow: -2px -2px 0 #000, 2px -2px 0 #000, -2px 2px 0 #000, 2px 2px 0 #000;">
+                    Catálogo de NPCs
+                </h1>
+                <div class="divider w-24 mx-auto divider-primary"></div>
+
+                <!-- Barra de Pesquisa -->
+                <div class="max-w-md mx-auto mt-4 relative px-4">
+                    <input type="text" id="npc-search" placeholder="🔍 Pesquisar NPC ou drop..."
+                        class="input input-bordered w-full rounded-full bg-white text-black border-white focus:border-primary transition-all placeholder:text-black/50">
+                </div>
+            </div>
+
+            <div id="npc-grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+
+                <!-- Ninja do Som -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/ninja do som.jpeg" class="char-img" alt="Ninja do Som">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja do Som</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Intenção Assassina – 2%</p>
+                            <p>• <span class="font-semibold">Chance Drop:</span> Kusanagi – 5%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja da Nuvem -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/ninja da nuvem.jpeg" class="char-img" alt="Ninja da Nuvem">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja da Nuvem</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Estilo Raio Negro – 2%</p>
+                            <p>• <span class="font-semibold">Chance Drop:</span> Zanbato – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja Hyūga -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/hyuga da folha.jpeg" class="char-img" alt="Ninja Hyūga">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja Hyūga</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Byakugan Gennin – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja Uchiha -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/uchiha da folha.jpeg" class="char-img" alt="Ninja Uchiha">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja Uchiha</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Sharingan – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja de Uzushiogakure -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/ninja de uzo.jpeg" class="char-img" alt="Ninja de Uzushiogakure">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja de Uzushiogakure</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Regeneração de Vigor – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja da Areia -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/ninja da areia.jpeg" class="char-img" alt="Ninja da Areia">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja da Areia</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Sangue Gaara – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja de Amegakure -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/ninja da chuva.jpeg" class="char-img" alt="Ninja de Amegakure">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja de Amegakure</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Rinnegan Nagato – 2%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ninja de Kirigakure -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/ninja da névoa.jpeg" class="char-img" alt="Ninja de Kirigakure">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Ninja de Kirigakure</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Espada da Névoa – 5% (7 Restantes)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Entidade -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/entidade.jpeg" class="char-img" alt="Entidade">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Entidade</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Rinnegan Supremo {Sasuke Uchiha} – 25%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tigre Branco -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/tigre.jpeg" class="char-img" alt="Tigre Branco">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Tigre Branco</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Técnica Sensorial Dimensional – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coelhos Assassinos -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/coelhos.jpeg" class="char-img" alt="Coelhos Assassinos">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Coelhos Assassinos</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Pergaminho Múltiplos Clones das Sombras – 5%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tubarão de Chakra -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/tubarão de chakra.jpeg" class="char-img" alt="Tubarão de Chakra">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Tubarão de Chakra</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Absorção de Chakra – 5%</p>
+                            <p>• <span class="font-semibold">Chance Drop:</span> 5 Tubarões Famintos {Kisame} – 10%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rex — Tiranossauro Experimental -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/rex.jpeg" class="char-img" alt="Rex — Tiranossauro Experimental">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Rex — Tiranossauro Experimental</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Sangue Hashirama – 10%</p>
+                            <p>• <span class="font-semibold">Chance Drop:</span> Sangue Hagoromo – 5%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Velociraptor — Predador Experimental -->
+                <div class="pergaminho-card char-card">
+                    <div class="char-img-container">
+                        <img src="pages/sistemas/caca_npcs/assets/raptor.jpeg" class="char-img" alt="Velociraptor — Predador Experimental">
+                    </div>
+                    <div class="p-3 flex flex-col items-center w-full gap-1.5 text-center">
+                        <h3 class="char-name">Velociraptor — Predador Experimental</h3>
+                        <div class="w-full text-xs pergaminho-drops rounded-md p-2 flex flex-col gap-1">
+                            <p>• <span class="font-semibold">Chance Drop:</span> Cintilação Corporal {Shisui} – 3%</p>
+                            <p>• <span class="font-semibold">Chance Drop:</span> Cintilação Corporal {Raikage} – 5%</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('npc-search').addEventListener('input', function (e) {
+            const searchTerm = e.target.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            const cards = document.querySelectorAll('.char-card');
+
+            cards.forEach(card => {
+                const text = card.textContent.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+                card.style.display = text.includes(searchTerm) ? 'flex' : 'none';
+            });
+        });
+    </script>
+</body>
+
+</html>
